@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css"
+        integrity="sha512-FdAV4hphiNQnSV3CopyZQ5GY8ZNiwmI0pGo8meKtmmKjtiro8TNuRB6tqanbQo+tMGRcYxYJkBT5lQTe/3oTlQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="h-screen w-full ">
+        <div class="flex items-center justify-around bg-blue-800">
+            <h1 class="text-7xl text-center  py-4 text-white">News</h1>
+            <div class="w-1/2 relative">
+                <input type="text" placeholder="search your news..."
+                class="border border-white w-full h-15 rounded-full px-10 text-2xl bg-white">
+                <i class="ri-search-line absolute right-10 top-4 text-2xl"></i>
+            </div>
+        </div>
+        <div id="page"></div>
+    </div>
+
+    <!-- module js -->
+     <script src="./config.js"></script>
+    <script type="module" src="./script.js"></script>
+</body>
+
+</html>
